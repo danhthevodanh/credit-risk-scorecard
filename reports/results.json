@@ -1,0 +1,401 @@
+{
+  "data": {
+    "rows_raw": 30000,
+    "duplicates_removed": 35,
+    "undocumented_education": 345,
+    "undocumented_marriage": 54,
+    "negative_balance_latest": 590,
+    "clients": 29965,
+    "missed_rate": 0.22125813449023862
+  },
+  "portfolio": {
+    "trend": [
+      {
+        "month_no": 1,
+        "month": "Apr",
+        "accounts": 29965,
+        "balance": 1168263524.0,
+        "late_account_ratio": 0.1027198398131153,
+        "group2plus_ratio": 0.1308125674220742,
+        "npl_ratio": 0.003056336114795963
+      },
+      {
+        "month_no": 2,
+        "month": "May",
+        "accounts": 29965,
+        "balance": 1210408224.0,
+        "late_account_ratio": 0.09901551810445519,
+        "group2plus_ratio": 0.1215550498440764,
+        "npl_ratio": 0.004869860335648215
+      },
+      {
+        "month_no": 3,
+        "month": "Jun",
+        "accounts": 29965,
+        "balance": 1298985019.0,
+        "late_account_ratio": 0.11710328716836309,
+        "group2plus_ratio": 0.12758699644402904,
+        "npl_ratio": 0.005103371403854504
+      },
+      {
+        "month_no": 4,
+        "month": "Jul",
+        "accounts": 29965,
+        "balance": 1411350526.0,
+        "late_account_ratio": 0.1405639913232104,
+        "group2plus_ratio": 0.14129759143902426,
+        "npl_ratio": 0.006318405552498445
+      },
+      {
+        "month_no": 5,
+        "month": "Aug",
+        "accounts": 29965,
+        "balance": 1476191002.0,
+        "late_account_ratio": 0.14807275154346738,
+        "group2plus_ratio": 0.15281121053737462,
+        "npl_ratio": 0.007568255723590977
+      },
+      {
+        "month_no": 6,
+        "month": "Sep",
+        "accounts": 29965,
+        "balance": 1537376718.0,
+        "late_account_ratio": 0.22679793091940598,
+        "group2plus_ratio": 0.19365470968450038,
+        "npl_ratio": 0.007677380476630843
+      }
+    ],
+    "roll_matrix": {
+      "On time": {
+        "On time": 0.9388552065764082,
+        "1-2 months": 0.0611447934235918,
+        "3 months": 0.0,
+        "4+ months": 0.0
+      },
+      "1-2 months": {
+        "On time": 0.25290875688916103,
+        "1-2 months": 0.683955909369259,
+        "3 months": 0.06313533374157991,
+        "4+ months": 0.0
+      },
+      "3 months": {
+        "On time": 0.1588447653429603,
+        "1-2 months": 0.4250902527075812,
+        "3 months": 0.1588447653429603,
+        "4+ months": 0.2572202166064982
+      },
+      "4+ months": {
+        "On time": 0.03137254901960784,
+        "1-2 months": 0.27320261437908494,
+        "3 months": 0.050980392156862744,
+        "4+ months": 0.6444444444444445
+      }
+    },
+    "reach_4plus_12m": {
+      "On time": 0.02653671836237242,
+      "1-2 months": 0.0802541651437695,
+      "3 months": 0.3485288583320464,
+      "4+ months": 1.0
+    },
+    "consistency_5m": {
+      "On time": {
+        "accounts": 26887,
+        "forecast": 0.005062514739762556,
+        "actual": 0.003421727972626176
+      },
+      "1-2 months": {
+        "accounts": 2766,
+        "forecast": 0.04849619502814512,
+        "actual": 0.04049168474331164
+      },
+      "3 months": {
+        "accounts": 184,
+        "forecast": 0.32558880759636477,
+        "actual": 0.3858695652173913
+      }
+    },
+    "one_month_late_accounts": {
+      "Apr": 0,
+      "May": 0,
+      "Jun": 2,
+      "Jul": 4,
+      "Aug": 28,
+      "Sep": 3667
+    },
+    "segments": [
+      {
+        "segment_type": "credit_limit",
+        "segment": "1: below 50k",
+        "clients": 4310,
+        "missed_rate": 0.3605568445475638
+      },
+      {
+        "segment_type": "credit_limit",
+        "segment": "2: 50k to 100k",
+        "clients": 7133,
+        "missed_rate": 0.26033926819010234
+      },
+      {
+        "segment_type": "credit_limit",
+        "segment": "3: 100k to 200k",
+        "clients": 7390,
+        "missed_rate": 0.2078484438430311
+      },
+      {
+        "segment_type": "credit_limit",
+        "segment": "4: 200k to 300k",
+        "clients": 6024,
+        "missed_rate": 0.16367861885790172
+      },
+      {
+        "segment_type": "credit_limit",
+        "segment": "5: 300k and above",
+        "clients": 5108,
+        "missed_rate": 0.13645262333594363
+      },
+      {
+        "segment_type": "months_late",
+        "segment": "0",
+        "clients": 23169,
+        "missed_rate": 0.1383745522033752
+      },
+      {
+        "segment_type": "months_late",
+        "segment": "1",
+        "clients": 3667,
+        "missed_rate": 0.34033269702754293
+      },
+      {
+        "segment_type": "months_late",
+        "segment": "2",
+        "clients": 2666,
+        "missed_rate": 0.691297824456114
+      },
+      {
+        "segment_type": "months_late",
+        "segment": "3",
+        "clients": 322,
+        "missed_rate": 0.7577639751552795
+      },
+      {
+        "segment_type": "months_late",
+        "segment": "4+",
+        "clients": 141,
+        "missed_rate": 0.6312056737588653
+      }
+    ]
+  },
+  "scorecard": {
+    "train_clients": 20975,
+    "test_clients": 8990,
+    "gini_train": 0.5370958566998585,
+    "gini_test": 0.5208382570356072,
+    "auc_test": 0.7604191285178036,
+    "gini_test_ci95": [
+      0.4968824946873031,
+      0.5443247758223773
+    ],
+    "gini_cv_folds": [
+      0.5314925543338189,
+      0.522097608794317,
+      0.5556403243511394,
+      0.5378946201830213,
+      0.5261312181374878
+    ],
+    "ks_test": 0.407782440618086,
+    "psi_train_test": 0.0013385102813372155,
+    "predicted_rate_test": 0.22096648297305152,
+    "actual_rate_test": 0.22124582869855394,
+    "gini_with_demographics": 0.5256512590422873,
+    "gini_boosting": 0.5313303299557364,
+    "gini_on_time_only": 0.2757134328337685,
+    "share_on_time": 0.7744160177975529,
+    "gini_months_late_alone": 0.3940879235164927,
+    "coefficients": {
+      "months_late_now": -0.7119192792551028,
+      "times_late_prev5": -0.4332039704108805,
+      "credit_limit": -0.5290159052327061,
+      "paid_to_limit": -0.7719321218506989,
+      "zero_payments": -0.2556746805468467
+    },
+    "iv": {
+      "months_late_now": 0.8657813850330022,
+      "times_late_prev5": 0.6557951670227038,
+      "credit_limit": 0.17543253633466838,
+      "paid_to_limit": 0.0507596042308153,
+      "zero_payments": 0.25978657469139954
+    },
+    "score_min": 348.7912996150225,
+    "score_max": 697.9890656921581,
+    "bands": [
+      {
+        "band": 1,
+        "clients": 899,
+        "min_score": 348.7912996150225,
+        "max_score": 488.02622689795794,
+        "missed": 620,
+        "actual": 0.6896551724137931,
+        "predicted": 0.7003392491257932,
+        "share_of_missed": 0.3117144293614882
+      },
+      {
+        "band": 2,
+        "clients": 899,
+        "min_score": 488.02622689795794,
+        "max_score": 558.5869527582379,
+        "missed": 376,
+        "actual": 0.41824249165739713,
+        "predicted": 0.41638653082751637,
+        "share_of_missed": 0.5007541478129713
+      },
+      {
+        "band": 3,
+        "clients": 899,
+        "min_score": 558.5869527582379,
+        "max_score": 594.4860678310093,
+        "missed": 219,
+        "actual": 0.2436040044493882,
+        "predicted": 0.2519390418872175,
+        "share_of_missed": 0.6108597285067874
+      },
+      {
+        "band": 4,
+        "clients": 899,
+        "min_score": 594.4860678310093,
+        "max_score": 620.5038072848982,
+        "missed": 174,
+        "actual": 0.1935483870967742,
+        "predicted": 0.17939950379394298,
+        "share_of_missed": 0.698340874811463
+      },
+      {
+        "band": 5,
+        "clients": 899,
+        "min_score": 620.5038072848982,
+        "max_score": 638.6806677718638,
+        "missed": 134,
+        "actual": 0.14905450500556172,
+        "predicted": 0.14007338958037857,
+        "share_of_missed": 0.7657114127702364
+      },
+      {
+        "band": 6,
+        "clients": 899,
+        "min_score": 638.6806677718638,
+        "max_score": 639.7098061687616,
+        "missed": 112,
+        "actual": 0.12458286985539488,
+        "predicted": 0.12620483606183022,
+        "share_of_missed": 0.8220211161387632
+      },
+      {
+        "band": 7,
+        "clients": 899,
+        "min_score": 639.7098061687616,
+        "max_score": 656.1046011961528,
+        "missed": 126,
+        "actual": 0.14015572858731926,
+        "predicted": 0.1171458865138878,
+        "share_of_missed": 0.8853695324283559
+      },
+      {
+        "band": 8,
+        "clients": 899,
+        "min_score": 656.1046011961528,
+        "max_score": 656.1046011961528,
+        "missed": 84,
+        "actual": 0.09343715239154617,
+        "predicted": 0.10302380143140338,
+        "share_of_missed": 0.9276018099547512
+      },
+      {
+        "band": 9,
+        "clients": 899,
+        "min_score": 656.1046011961528,
+        "max_score": 666.3261108881364,
+        "missed": 77,
+        "actual": 0.08565072302558398,
+        "predicted": 0.09567108432555536,
+        "share_of_missed": 0.9663147310206134
+      },
+      {
+        "band": 10,
+        "clients": 899,
+        "min_score": 666.3261108881364,
+        "max_score": 697.9890656921581,
+        "missed": 67,
+        "actual": 0.07452725250278086,
+        "predicted": 0.07948150618298959,
+        "share_of_missed": 1.0
+      }
+    ]
+  },
+  "provision": {
+    "balance": 1537376718.0,
+    "rule_total": 29253885.085,
+    "el_total": 62814722.00339287,
+    "rule_ratio": 0.019028442893981694,
+    "el_ratio": 0.04085837990646146,
+    "npl_ratio": 0.007677380476630843,
+    "by_bucket": {
+      "On time": {
+        "balance": 1239656476.0,
+        "rule": 9297423.57,
+        "el": 30476609.994144324
+      },
+      "1-2 months": {
+        "balance": 273739052.0,
+        "rule": 15739995.49,
+        "el": 19926544.023265358
+      },
+      "3 months": {
+        "balance": 12178164.0,
+        "rule": 700244.43,
+        "el": 3559298.485983181
+      },
+      "4+ months": {
+        "balance": 11803026.0,
+        "rule": 3516221.595,
+        "el": 8852269.5
+      }
+    },
+    "by_group": {
+      "1": {
+        "balance": 1239656476.0,
+        "rule": 9297423.57
+      },
+      "2": {
+        "balance": 285917216.0,
+        "rule": 16440239.92
+      },
+      "3": {
+        "balance": 8246047.0,
+        "rule": 1711054.7525000002
+      },
+      "4": {
+        "balance": 3556979.0,
+        "rule": 1805166.8425
+      }
+    },
+    "el_ratio_by_lgd": {
+      "0.55": 0.029962811931405074,
+      "0.75": 0.04085837990646146,
+      "0.95": 0.05175394788151784
+    },
+    "el_ratio_by_roll_stress": {
+      "1.0": 0.04085837990646146,
+      "1.25": 0.06511527539870729,
+      "1.5": 0.09651408824447884
+    },
+    "el_ratio_without_september_move": 0.03730068881326601,
+    "pd_12m": {
+      "On time": 0.02653671836237242,
+      "1-2 months": 0.0802541651437695,
+      "3 months": 0.3485288583320464,
+      "4+ months": 1.0
+    },
+    "el_ratio_corrected_on_time_pd": 0.034433393668861244,
+    "el_ratio_low_case": 0.020069138168489865,
+    "el_ratio_no_ccf": 0.034594277033947386
+  }
+}
